@@ -1,4 +1,4 @@
-> **2015-12-08:** Meeting 2
+**2015-12-08:** Meeting 2
 
 > **Project members:** Anders, Fredrik, Johan
 
@@ -9,13 +9,13 @@
 > **Summary:** Decisions made: Tank arcade shooter and discussed some details regarding the game design
 
 
-> **Summary:**  Met and chose versioning (github), language (java), framework (jMonkey)
-
-> **2015-12-07:** Meeting 1
+**2015-12-07:** Meeting 1
 
 > **Project members:** Anders, Fredrik, Johan & Marcus.
 
 > **Project plan:** N/A
+
+> **Summary:**  Met and chose versioning (github), language (java), framework (jMonkey)
 
 > **Participants:** Full team
 
