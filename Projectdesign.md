@@ -1,8 +1,13 @@
 1. Tankybanky. Shoot-em-up arcade shooter with tanks 4-8 players. (Think 80-s arcade)
+
 2. Each user is represented as a tank. Every tank has a different colour. Sounds from firing the cannon and a simple chat interface. Projectiles are colored as the player (also chat)
+
 3. Parabollic trajectory for projectiles. Dynamic lighting depending on the light-source.
+
 4. 4-8 players (at minimum).  The basic design is solving this through a server-client relationship. Clients themselves check collision. Server checks for hits on other players.
+
 5. Moving around the environment, shooting projectiles at eachother. also shooting projectiles which hits walls. Other functionality is chatting between players.
+
 6. Automatic turrets (which rotate and check if someone is within its range and tries to shoot that tank)
 
 7. 
