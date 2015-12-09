@@ -17,11 +17,11 @@
 
  c) Clients calculate collisions. Server validates hits.
 
- d) Real-Time System Design and Resource Managment
+ d) Collision detection (Quadtree based mapping to know if collisions occur faster)
 
  e) Consensus algorithm to check who should take-over server if server goes down.
 
- f) **Local games? **
+ f) Reduce communication (more calculations on clients.) 
 
  g) Configuration: Configfiles (global settings and personal settings).
  Deployment: installer.
