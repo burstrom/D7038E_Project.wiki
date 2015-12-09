@@ -30,4 +30,6 @@
 
 9. Sounds from other tanks (both motor and shooting sounds) from both friendly and enemy.
 
+### TODO/DISCUSS:
 * Minimap
+* Gamerules (What happens during hits)?
