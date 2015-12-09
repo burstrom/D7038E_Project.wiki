@@ -1,5 +1,4 @@
-**2015-12-08:** Meeting 2
-
+**2015-12-09:** Meeting 3
 > **Project members:** Anders, Markus, Johan
 
 > **Project plan:** N/A
