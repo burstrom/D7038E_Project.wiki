@@ -6,4 +6,4 @@ Welcome to the D7038E_Project wiki!
 
 [Project Design](https://github.com/burstrom/D7038E_Project/wiki/Projectdesign)
 
-[Issue tracking](https://github.com/burstrom/D7038E_Project/wiki/Issues)
+[Issue/Task tracking](https://github.com/burstrom/D7038E_Project/wiki/Issues)
