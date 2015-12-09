@@ -15,11 +15,11 @@
 
  b) Heterogeneity is achieved by allowing players to play on either windows or linux.. Maybe in-browser client also?
 
- c) **Distributed interaction**
+ c) Clients calculate collisions. Server validates hits.
 
- d) **Real-Time System Design and Resource Managment**
+ d) Real-Time System Design and Resource Managment
 
- e) **Consensus algorithm to check who should take-over server if server goes down.**
+ e) Consensus algorithm to check who should take-over server if server goes down.
 
  f) **Local games? **
 
