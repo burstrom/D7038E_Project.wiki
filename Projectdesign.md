@@ -29,3 +29,5 @@
 8. Working process in this process will be similar fashion as the kanban-method. We will try to plan up the work into smaller issues and then keep regular meetings and setup deadlines.
 
 9. Sounds from other tanks (both motor and shooting sounds) from both friendly and enemy.
+
+* Minimap
