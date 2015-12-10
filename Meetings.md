@@ -1,3 +1,27 @@
+**2015-12-10:** Meeting 4
+> **Project members:** Anders, Fredrik, Johan
+
+> **Project plan:** N/A
+
+> **Participants:** Markus not present.
+
+> **Summary:** To get work done, project must be clearly sectioned up.
+
+> **Timeline:** https://docs.google.com/drawings/d/1u38gb0r4-JyUqcmtcXD9MHdYWZMNPnbFdIo0CNG6m0c/edit
+
+> **Decisions:** 
+
+> 1). No procedural generation of levels. One single fixed map. 
+
+> 2). If at all possible, code things in pairs. 
+
+> 3). simple shapes of tanks, simple lights, static weapons. Ballistic trajectory bullets. One shot=one kill if hit. Shots hitting anything else disappears. Day-night-cycle (change colour with time). 
+
+> **Assignments:** Fredrik: Game world and logic. Johan: Networking etc. Marcus will presumably work on game world with Fredrik
+
+> Issues have been opened concerning the simple gameplay demo and the networking demo. Consult with the team if changes are to be made.
+
+
 **2015-12-09:** Meeting 3
 > **Project members:** Anders, Markus, Johan
 
