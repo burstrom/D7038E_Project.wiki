@@ -1,4 +1,12 @@
 **2015-12-14:** Meeting 5:
+> **Project memebers:** Johan, Fredrik, Markus, Anders
+
+> **Participants:** All present
+
+> **Summary:** 
+
+
+**2015-12-14:** Meeting 5:
 > **Project memebers:** Johan, Fredrik
 
 > **Participants:** Markus, Anders not present.
